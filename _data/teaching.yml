@@ -4,7 +4,7 @@
   year: 2025
   term: "Fall 2025"
   level: "Graduate Course"
-  note: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology"
+  prize: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology"
 
 - place: "Harvard University"
   course: "Chemistry 246: Advanced Statistical Mechanics"
@@ -12,7 +12,8 @@
   year: 2024
   term: "Fall 2024"
   level: "Graduate Course"
-  note: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology. Perfect 5.0/5.0 student evaluations in all categories."
+  note: "Perfect 5.0/5.0 student evaluations in all categories."
+  prize: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology"
 
 - place: "Harvard University"
   course: "Chemistry 161: Statistical Thermodynamics"
@@ -20,7 +21,7 @@
   year: 2024
   term: "Spring 2024"
   level: "Undergraduate Course"
-  note: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology"
+  prize: "Certificate of Distinction in Teaching, Department of Chemistry and Chemical Biology"
 
 - place: "Harvard Summer Program in Vietnam (HVIET): The Science of Sound: Physics, Cognition, and Computation"
   role: "Seminar Leader and Blue House Co-Leader"
