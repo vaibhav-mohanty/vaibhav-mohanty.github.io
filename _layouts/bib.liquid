@@ -201,15 +201,21 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
+      {% if entry.version_note %}
+        <i
+          class="fa-solid fa-code-compare ml-1"
+          data-toggle="popover"
+          data-placement="top"
+          data-html="true"
+          data-content="{{ entry.version_note | escape }}"
+          title="Other version of this paper"
+        >
+        </i>
+      {% endif %}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
-    {% if entry.version_note %}
-      <div class="periodical">
-        <em>{{ entry.version_note | strip }}</em>
-      </div>
-    {% endif %}
     {% endif %}
 
     <!-- Links/Buttons -->
