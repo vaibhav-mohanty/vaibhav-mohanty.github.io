@@ -6,24 +6,24 @@
 
 - date: "2026-12-12"
   type: paper
-  text: "Our paper [*Phenotypic noise drives evolutionary dynamics in adapting populations*](https://www.pnas.org/doi/10.1073/pnas.2623381123), with Anna Sappington, Eugene Shakhnovich, and Bonnie Berger, is published in *PNAS*."
+  text: "[*Phenotypic noise drives evolutionary dynamics in adapting populations*](https://www.pnas.org/doi/10.1073/pnas.2623381123), with Anna Sappington, Eugene Shakhnovich, and Bonnie Berger, is now published in *PNAS*."
 
 - date: "2026-11-19"
   type: paper
-  text: "[*Phase diagrams for biophysical fitness landscape design*](https://journals.aps.org/prresearch/accepted/10.1103/3np2-7pc4) is accepted to *Physical Review Research*."
+  text: "[*Phase diagrams for biophysical fitness landscape design*](https://journals.aps.org/prresearch/accepted/10.1103/3np2-7pc4), with Eugene Shakhnovich, is now accepted to *Physical Review Research*."
 
 - date: "2026-10-01"
   type: award
-  text: "Won a Best Poster Award (6 awarded among 169 posters) at the New England Computational Biology Symposium (NECB 2026)."
+  text: "Won a Best Poster Award (top 4%) at the New England Computational Biology Symposium (NECB 2026)."
 
 - date: "2026-09-14"
   type: news
-  text: "Our fitness landscape design work is featured by [Harvard FAS](https://current.fas.harvard.edu/stories/how-build-evolutionary-trap-viruses), the [Hertz Foundation](https://www.hertzfoundation.org/news/setting-traps-for-viruses/), and [Phys.org](https://phys.org/news/2026-09-antibody-cocktails-viruses-evolutionary-dead.html)."
+  text: "Fitness landscape design research featured by [Harvard FAS](https://current.fas.harvard.edu/stories/how-build-evolutionary-trap-viruses), the [Hertz Foundation](https://www.hertzfoundation.org/news/setting-traps-for-viruses/), and [Phys.org](https://phys.org/news/2026-09-antibody-cocktails-viruses-evolutionary-dead.html)."
 
-# CHECK: publication day (PRE 114, 034129; issue 3 is September). Swap the arXiv link for the journal link once you have it
-- date: "2026-09-01"
+# Phys. Rev. E 114, 034129, published September 14, 2026
+- date: "2026-09-14"
   type: paper
-  text: "*Diffusion with conserved marginal distributions and information theory in fracton hydrodynamics*, with Sunghan Ro, is published in *Physical Review E* ([arXiv](http://arxiv.org/abs/2604.26093))."
+  text: "[*Diffusion with conserved marginal distributions and information theory in fracton hydrodynamics*](https://doi.org/10.1103/8wsp-p1xb), with Sunghan Ro, is now published in *Physical Review E*."
 
 - date: "2026-07-18"
   type: paper
@@ -32,12 +32,12 @@
 # CHECK: publication day (vol. 123, issue 26 is about the end of June; press coverage followed in September)
 - date: "2026-06-30"
   type: paper
-  text: "[*Biophysical fitness landscape design traps viral evolution*](https://www.pnas.org/doi/10.1073/pnas.2611571123) is published in *PNAS*."
+  text: "[*Biophysical fitness landscape design traps viral evolution*](https://www.pnas.org/doi/10.1073/pnas.2611571123), with Eugene Shakhnovich, is now published in *PNAS*."
 
 # CHECK: day of the conference talk
 - date: "2026-05-01"
   type: paper
-  text: "Our paper *Evolutionary dynamics under phenotypic uncertainty*, with Anna Sappington, Eugene Shakhnovich, and Bonnie Berger, appears as a full paper at RECOMB 2026."
+  text: "[*Evolutionary dynamics under phenotypic uncertainty*](https://www.biorxiv.org/content/10.64898/2026.03.15.711953v1), with Anna Sappington, Eugene Shakhnovich, and Bonnie Berger, is now published as a full paper at RECOMB 2026."
 
 # CHECK: arXiv posting day
 - date: "2026-04-01"
@@ -62,11 +62,11 @@
 # Published online February 2026; issue 125(6), March 17, 2026
 - date: "2026-02-01"
   type: paper
-  text: "[*Thermally activated history-dependent homogenization of G-quadruplexes in an ALS/FTD-associated gene*](https://www.cell.com/biophysj/fulltext/S0006-3495(26)00086-X) is published in *Biophysical Journal*."
+  text: "[*Thermally activated history-dependent homogenization of G-quadruplexes in an ALS/FTD-associated gene*](https://www.cell.com/biophysj/fulltext/S0006-3495(26)00086-X), with Daniel Ross, Bidyut K. Mohanty, and colleagues, is now published in *Biophysical Journal*."
 
 - date: "2025-07-03"
   type: news
-  text: "Our work on forecasting high-risk SARS-CoV-2 variants is featured in the [Harvard Gazette](https://news.harvard.edu/gazette/story/2025/07/forecasting-the-next-variant/)."
+  text: "Research on forecasting high-risk SARS-CoV-2 variants featured in the [Harvard Gazette](https://news.harvard.edu/gazette/story/2025/07/forecasting-the-next-variant/)."
 
 # CHECK: day of the award (period April 2025 to April 2027)
 - date: "2025-04-01"
@@ -86,7 +86,7 @@
 # CHECK: publication day
 - date: "2025-01-03"
   type: paper
-  text: "[*Probabilistic genotype-phenotype maps reveal mutational robustness of RNA folding, spin glasses, and quantum circuits*](https://link.aps.org/doi/10.1103/PhysRevResearch.7.013118), with Anna Sappington, is published in *Physical Review Research*."
+  text: "[*Probabilistic genotype-phenotype maps reveal mutational robustness of RNA folding, spin glasses, and quantum circuits*](https://link.aps.org/doi/10.1103/PhysRevResearch.7.013118), with Anna Sappington, is now published in *Physical Review Research*."
 
 # CHECK: month awarded (CV says 2024)
 - date: "2024-09-01"
@@ -96,7 +96,7 @@
 # CHECK: month of the collection
 - date: "2024-07-01"
   type: news
-  text: "Our blancmange-curve robustness paper is selected for the *Journal of the Royal Society Interface* 20th Anniversary Collection as one of 12 of the most popular articles in the journal's history."
+  text: "[*Maximum mutational robustness in genotype–phenotype maps follows a self-similar blancmange-like curve*](https://doi.org/10.1098/rsif.2023.0169) selected for the *Journal of the Royal Society Interface* 20th Anniversary Collection as one of 12 of the most popular articles in the journal's history."
 
 - date: "2024-06-28"
   type: news
@@ -104,15 +104,15 @@
 
 - date: "2024-05-28"
   type: paper
-  text: "[*Biophysical principles predict fitness of SARS-CoV-2 variants*](https://doi.org/10.1073/pnas.2314518121) is published in *PNAS*."
+  text: "[*Biophysical principles predict fitness of SARS-CoV-2 variants*](https://doi.org/10.1073/pnas.2314518121), with Dianzhuo Wang, Marian Huot, and Eugene Shakhnovich, is now published in *PNAS*."
 
 - date: "2023-08-04"
   type: news
-  text: "Our blancmange-curve robustness work is covered by [Live Science](https://www.livescience.com/physics-mathematics/mathematics/scientists-uncover-hidden-math-that-governs-genetic-mutations), [ScienceAlert](https://www.sciencealert.com/scientists-discover-pure-math-is-written-into-evolutionary-genetics), [Phys.org](https://phys.org/news/2023-08-scientists-uncover-theory-evolutionary-genetics.html), and others."
+  text: "Blancmange-curve robustness research covered by [Live Science](https://www.livescience.com/physics-mathematics/mathematics/scientists-uncover-hidden-math-that-governs-genetic-mutations), [ScienceAlert](https://www.sciencealert.com/scientists-discover-pure-math-is-written-into-evolutionary-genetics), [Phys.org](https://phys.org/news/2023-08-scientists-uncover-theory-evolutionary-genetics.html), and others."
 
 - date: "2023-07-26"
   type: paper
-  text: "[*Maximum mutational robustness in genotype–phenotype maps follows a self-similar blancmange-like curve*](https://doi.org/10.1098/rsif.2023.0169) is published in *Journal of the Royal Society Interface*."
+  text: "[*Maximum mutational robustness in genotype–phenotype maps follows a self-similar blancmange-like curve*](https://doi.org/10.1098/rsif.2023.0169), with Ard Louis and colleagues, is now published in *Journal of the Royal Society Interface*."
 
 - date: "2023-05-23"
   type: award
@@ -125,16 +125,16 @@
 # CHECK: publication day (January 2023 issue)
 - date: "2023-01-23"
   type: paper
-  text: "[*Robustness and stability of spin-glass ground states to perturbed interactions*](https://doi.org/10.1103/PhysRevE.107.014126), with Ard Louis, is published in *Physical Review E*."
+  text: "[*Robustness and stability of spin-glass ground states to perturbed interactions*](https://doi.org/10.1103/PhysRevE.107.014126), with Ard Louis, is now published in *Physical Review E*."
 
 # CHECK: online publication month (2020)
 - date: "2020-08-01"
   type: paper
-  text: "[*A 5-dimensional Tonnetz for nearly symmetric hexachords*](https://doi.org/10.1080/17459737.2020.1799087) is published in *Journal of Mathematics and Music*."
+  text: "[*A 5-dimensional Tonnetz for nearly symmetric hexachords*](https://doi.org/10.1080/17459737.2020.1799087) is now published in *Journal of Mathematics and Music*."
 
 - date: "2019-08-23"
   type: paper
-  text: "[*Lazy electrons in graphene*](https://doi.org/10.1073/pnas.1908624116), with Eric Heller, is published in *PNAS*."
+  text: "[*Lazy electrons in graphene*](https://doi.org/10.1073/pnas.1908624116), with Eric Heller, is now published in *PNAS*."
 
 # CHECK: Commencement day
 - date: "2019-05-30"
@@ -175,7 +175,7 @@
 # CHECK: online publication day (January 2018)
 - date: "2018-01-05"
   type: paper
-  text: "[*Comparison of cumulant expansion and q-space imaging estimates for diffusional kurtosis in brain*](https://doi.org/10.1016/j.mri.2017.12.030) is published in *Magnetic Resonance Imaging*."
+  text: "[*Comparison of cumulant expansion and q-space imaging estimates for diffusional kurtosis in brain*](https://doi.org/10.1016/j.mri.2017.12.030), with Jens Jensen and colleagues, is now published in *Magnetic Resonance Imaging*."
 
 # CHECK: month
 - date: "2018-01-01"
