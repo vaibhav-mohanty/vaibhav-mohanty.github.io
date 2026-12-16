@@ -1,0 +1,27 @@
+{%- comment -%}
+  Recent highlights on the front page. Entries live in _data/highlights.yml.
+  Usage: {% include highlights.liquid limit=5 %}
+{%- endcomment -%}
+{%- assign highlight_icons = "paper:fa-file-lines,award:fa-trophy,news:fa-newspaper,talk:fa-microphone" | split: "," -%}
+{%- assign highlight_items = site.data.highlights | sort: "date" | reverse -%}
+{%- assign highlight_limit = include.limit | default: 5 -%}
+<div class="news">
+  <div class="table-responsive">
+    <table class="table table-sm table-borderless">
+      {%- for item in highlight_items limit: highlight_limit -%}
+        {%- assign icon = "fa-circle" -%}
+        {%- for pair in highlight_icons -%}
+          {%- assign kv = pair | split: ":" -%}
+          {%- if kv[0] == item.type -%}{%- assign icon = kv[1] -%}{%- endif -%}
+        {%- endfor -%}
+        <tr>
+          <th scope="row" style="width: 20%; white-space: nowrap;">{{ item.date | date: "%b %Y" }}</th>
+          <td>
+            <i class="fa-solid {{ icon }} fa-fw" style="color: var(--global-theme-color);" title="{{ item.type }}"></i>
+            {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}
+          </td>
+        </tr>
+      {%- endfor -%}
+    </table>
+  </div>
+</div>

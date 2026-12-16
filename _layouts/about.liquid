@@ -40,6 +40,12 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
+    <!-- Recent highlights (entries in _data/highlights.yml) -->
+    {% if page.highlights and page.highlights.enabled %}
+      <h2>recent highlights</h2>
+      {% include highlights.liquid limit=page.highlights.limit %}
+    {% endif %}
+
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
